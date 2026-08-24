@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silu's Gift — Little Smile in Every Wrap</title>
+<link rel="icon" type="image/png" href="logo.png">
+<meta name="description" content="Silu's Gift — Personalized gifting studio. Hampers, frames, resin art & custom keepsakes wrapped with a little smile.">
+<meta property="og:title" content="Silu's Gift — Little Smile in Every Wrap">
+<meta property="og:description" content="Custom & Personalized Gifting Studio.">
+<meta property="og:image" content="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #FFF6F8;
+    --surface: #FFFFFF;
+    --pale: #FBE4EC;
+    --pale-2: #FDEFF3;
+    --rose: #C2447A;
+    --rose-deep: #9E2F5F;
+    --plum: #5C3A4E;
+    --coral: #E85D75;
+    --coral-deep: #D6455D;
+    --gold: #E3B341;
+    --line: #F1D2DE;
+    --shadow: 0 10px 30px rgba(194, 68, 122, 0.12);
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+
+  html{ scroll-behavior: smooth; }
+
+  body{
+    background: var(--bg);
+    color: var(--plum);
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .display{
+    font-family: 'Playfair Display', serif;
+    color: var(--rose-deep);
+    letter-spacing: 0.2px;
+  }
+
+  .script{
+    font-family: 'Caveat', cursive;
+    color: var(--coral-deep);
+  }
+
+  a{ text-decoration: none; color: inherit; }
+  img{ max-width: 100%; display:block; }
+
+  .container{
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position: sticky;
+    top: 0;
+    z-index: 500;
+    background: rgba(255, 246, 248, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav-inner{
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    max-width: 1160px;
+    margin: 0 auto;
+  }
+
+  .brand{
+    display:flex;
+    align-items:center;
+    gap: 10px;
+  }
+
+  .brand img{
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: var(--shadow);
+    border: 2px solid #fff;
+    transition: transform 0.25s ease;
+  }
+  .brand:hover img{
+    transform: scale(1.08) rotate(3deg);
+  }
+
+  .brand-name{
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    color: var(--rose-deep);
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  .brand-tag{
+    font-size: 0.68rem;
+    color: var(--rose);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  nav ul{
+    list-style:none;
+    display:flex;
+    gap: 28px;
+    align-items:center;
+  }
+
+  nav a{
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--plum);
+    position: relative;
+    padding: 4px 0;
+  }
+
+  nav a::after{
+    content:'';
+    position:absolute;
+    left:0; bottom:-2px;
+    width:0; height:2px;
+    background: var(--coral);
+    transition: width .25s ease;
+  }
+  nav a:hover::after{ width:100%; }
+
+  .nav-cta{
+    background: var(--coral);
+    color:#fff !important;
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    box-shadow: 0 6px 16px rgba(232,93,117,0.35);
+  }
+  .nav-cta:hover{ background: var(--coral-deep); }
+
+  .menu-toggle{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    background:none;
+    border:none;
+    cursor:pointer;
+    padding: 6px;
+  }
+  .menu-toggle span{
+    width: 24px; height: 2px; background: var(--rose-deep); border-radius: 2px;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position: relative;
+    padding: 72px 24px 90px;
+    text-align:center;
+    overflow: hidden;
+  }
+
+  .hero::before, .hero::after{
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(2px);
+    opacity: 0.5;
+  }
+  .hero::before{
+    width: 220px; height:220px;
+    background: var(--pale);
+    top: -60px; left: -60px;
+  }
+  .hero::after{
+    width: 260px; height:260px;
+    background: var(--pale-2);
+    bottom: -100px; right: -80px;
+  }
+
+  .hero-content{ position: relative; z-index: 2; max-width: 720px; margin: 0 auto; }
+
+  .hero-logo{
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    box-shadow: var(--shadow);
+    border: 4px solid #fff;
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: gentleFloat 4s ease-in-out infinite;
+  }
+  .hero-logo:hover{
+    transform: scale(1.06) rotate(2deg);
+    box-shadow: 0 16px 36px rgba(194, 68, 122, 0.25);
+  }
+
+  @keyframes gentleFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-7px); }
+  }
+
+  .eyebrow{
+    display:inline-block;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--rose);
+    background: var(--pale);
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 18px;
+    font-weight: 600;
+  }
+
+  .hero h1{
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    line-height: 1.15;
+    margin-bottom: 18px;
+  }
+
+  .hero p.lead{
+    font-size: 1.05rem;
+    color: #7A5468;
+    max-width: 540px;
+    margin: 0 auto 32px;
+  }
+
+  .hero-actions{
+    display:flex;
+    gap: 16px;
+    justify-content:center;
+    flex-wrap: wrap;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap: 8px;
+    padding: 14px 28px;
+    border-radius: 32px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: none;
+    cursor:pointer;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+
+  .btn-primary{
+    background: var(--coral);
+    color: #fff;
+    box-shadow: 0 10px 22px rgba(232,93,117,0.38);
+  }
+  .btn-primary:hover{ background: var(--coral-deep); transform: translateY(-2px); }
+
+  .btn-outline{
+    background: #fff;
+    color: var(--rose-deep);
+    border: 1.5px solid var(--rose);
+  }
+  .btn-outline:hover{ background: var(--pale); transform: translateY(-2px); }
+
+  .btn-whatsapp{
+    background:#25D366;
+    color:#fff;
+    box-shadow: 0 10px 22px rgba(37,211,102,0.35);
+  }
+  .btn-whatsapp:hover{ background:#1DA851; transform: translateY(-2px); }
+
+  /* ---------- SECTION HEADINGS ---------- */
+  .section{ padding: 80px 24px; }
+  .section.alt{ background: var(--pale-2); }
+
+  .section-head{
+    text-align:center;
+    max-width: 620px;
+    margin: 0 auto 48px;
+  }
+
+  .section-head .eyebrow{ margin-bottom: 14px; }
+
+  .section-head h2{
+    font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+    margin-bottom: 12px;
+  }
+
+  .section-head p{ color:#7A5468; font-size: 0.98rem; }
+
+  /* ---------- CATEGORY CHIPS ---------- */
+  .chips{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content:center;
+    margin-bottom: 46px;
+  }
+
+  .chip{
+    padding: 9px 20px;
+    border-radius: 30px;
+    background: #fff;
+    border: 1.5px solid var(--line);
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--plum);
+    cursor:pointer;
+    transition: all .2s ease;
+  }
+  .chip:hover{ border-color: var(--rose); }
+  .chip.active{
+    background: var(--rose);
+    border-color: var(--rose);
+    color: #fff;
+  }
+
+  /* ---------- GALLERY (GIFT TAG CARDS) ---------- */
+  .gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 28px 24px;
+  }
+
+  .tag-card{
+    background: var(--surface);
+    border-radius: 4px 16px 16px 16px;
+    box-shadow: var(--shadow);
+    position: relative;
+    padding-top: 26px;
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+
+  .tag-card:hover{ transform: translateY(-6px); box-shadow: 0 18px 36px rgba(194,68,122,0.18); }
+
+  .tag-hole{
+    position:absolute;
+    top: -12px;
+    left: 22px;
+    width: 24px; height: 24px;
+    background: var(--bg);
+    border: 2px dashed var(--rose);
+    border-radius: 50%;
+  }
+  .tag-hole::after{
+    content:'';
+    position:absolute;
+    top: 50%; left:50%;
+    width: 8px; height:8px;
+    background: var(--surface);
+    border-radius: 50%;
+    transform: translate(-50%,-50%);
+  }
+
+  .tag-thumb{
+    height: 170px;
+    margin: 0 16px 16px;
+    border-radius: 10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 2.6rem;
+    background: linear-gradient(135deg, var(--pale), var(--pale-2));
+    border: 1px dashed var(--rose);
+    color: var(--rose);
+  }
+
+  .tag-body{ padding: 0 18px 20px; }
+
+  .tag-cat{
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--rose);
+    font-weight: 600;
+    margin-bottom: 4px;
+    display:block;
+  }
+
+  .tag-body h3{ font-size: 1.15rem; margin-bottom: 6px; }
+
+  .tag-body p.desc{
+    font-size: 0.85rem;
+    color: #8A6577;
+    margin-bottom: 10px;
+  }
+
+  .tag-price{
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--plum);
+    margin-bottom: 4px;
+  }
+  .tag-price span{ color: var(--rose); }
+
+  .tag-note{
+    font-size: 0.75rem;
+    color: #A87F92;
+    font-style: italic;
+    margin-bottom: 14px;
+  }
+
+  .tag-enquire{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap: 6px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 24px;
+    background: #EAFBF1;
+    color: #1DA851;
+    font-weight: 600;
+    font-size: 0.85rem;
+    border: 1.5px solid #BDEBD0;
+  }
+  .tag-enquire:hover{ background:#25D366; color:#fff; border-color:#25D366; }
+
+  .placeholder-flag{
+    margin-top: 34px;
+    text-align:center;
+    font-size: 0.8rem;
+    color: #A87F92;
+    background: #fff;
+    display:inline-block;
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: 1px dashed var(--rose);
+  }
+  .placeholder-wrap{ text-align:center; }
+
+  /* ---------- HOW IT WORKS ---------- */
+  .steps{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+  }
+
+  .step{
+    background: var(--surface);
+    padding: 30px 24px;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    text-align:center;
+    position: relative;
+  }
+
+  .step-num{
+    width: 42px; height:42px;
+    border-radius: 50%;
+    background: var(--pale);
+    color: var(--rose-deep);
+    font-family: 'Playfair Display', serif;
+    font-weight:700;
+    display:flex; align-items:center; justify-content:center;
+    margin: 0 auto 16px;
+  }
+
+  .step h3{ font-size: 1.05rem; margin-bottom: 8px; }
+  .step p{ font-size: 0.85rem; color:#8A6577; }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testimonials{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+  }
+
+  .note-card{
+    background: #FFFDF8;
+    padding: 28px 24px;
+    border-radius: 4px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    transform: rotate(-1deg);
+    position: relative;
+    border-left: 4px solid var(--gold);
+  }
+  .note-card:nth-child(2){ transform: rotate(1deg); }
+  .note-card:nth-child(3){ transform: rotate(-0.5deg); }
+
+  .note-card p.quote{
+    font-family: 'Caveat', cursive;
+    font-size: 1.3rem;
+    color: var(--plum);
+    line-height: 1.4;
+    margin-bottom: 14px;
+  }
+
+  .note-author{
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--rose-deep);
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about-wrap{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items:center;
+  }
+
+  .about-photo{
+    background: var(--surface);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    padding: 30px;
+    text-align:center;
+  }
+  .about-photo img{
+    width: 170px;
+    height: 170px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    box-shadow: var(--shadow);
+    object-fit: cover;
+    border: 4px solid #fff;
+    transition: transform 0.3s ease;
+  }
+  .about-photo img:hover{
+    transform: scale(1.04);
+  }
+  .about-photo .script{ font-size: 1.4rem; }
+
+  .about-text h2{ margin-bottom: 16px; }
+  .about-text p{ color:#7A5468; margin-bottom: 16px; font-size: 0.95rem; }
+
+  .ig-link{
+    display:inline-flex;
+    align-items:center;
+    gap: 8px;
+    font-weight: 600;
+    color: var(--rose-deep);
+    border-bottom: 2px solid var(--rose);
+    padding-bottom: 2px;
+  }
+
+  /* ---------- CONTACT ---------- */
+  .contact-wrap{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .contact-info{
+    background: var(--surface);
+    border-radius: 20px;
+    padding: 36px 30px;
+    box-shadow: var(--shadow);
+  }
+
+  .contact-info h3{ margin-bottom: 18px; }
+
+  .contact-row{
+    display:flex;
+    align-items:center;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.92rem;
+  }
+  .contact-row:last-child{ border-bottom:none; }
+
+  .contact-icon{
+    width: 40px; height:40px;
+    border-radius: 50%;
+    background: var(--pale);
+    display:flex; align-items:center; justify-content:center;
+    font-size: 1.1rem;
+    flex-shrink:0;
+  }
+
+  form{
+    background: var(--surface);
+    border-radius: 20px;
+    padding: 36px 30px;
+    box-shadow: var(--shadow);
+    display:flex;
+    flex-direction:column;
+    gap: 16px;
+  }
+
+  .field label{
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--rose-deep);
+    margin-bottom: 6px;
+    display:block;
+  }
+
+  .field input, .field select, .field textarea{
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1.5px solid var(--line);
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    background: #FFFBFC;
+    outline: none;
+    transition: border-color .2s ease;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{
+    border-color: var(--rose);
+  }
+
+  .field textarea{ resize: vertical; min-height: 90px; }
+
+  .form-msg{
+    display:none;
+    background: #EAFBF1;
+    color: #1DA851;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: 500;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background: var(--rose-deep);
+    color: #FBE4EC;
+    padding: 48px 24px 24px;
+    text-align:center;
+  }
+
+  footer .brand-name{ color:#fff; }
+
+  .footer-links{
+    display:flex;
+    gap: 24px;
+    justify-content:center;
+    margin: 20px 0;
+    flex-wrap:wrap;
+  }
+  .footer-links a{ font-size: 0.85rem; color: #FBE4EC; opacity: 0.9; }
+  .footer-links a:hover{ opacity:1; text-decoration: underline; }
+
+  .footer-note{
+    font-size: 0.78rem;
+    opacity: 0.7;
+    margin-top: 18px;
+  }
+
+  /* ---------- FLOATING BUTTONS ---------- */
+  .floating-actions{
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    display:flex;
+    flex-direction:column;
+    gap: 12px;
+    z-index: 600;
+  }
+
+  .fab{
+    width: 56px; height:56px;
+    border-radius: 50%;
+    display:flex; align-items:center; justify-content:center;
+    font-size: 1.5rem;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.22);
+    transition: transform .2s ease;
+    color:#fff;
+  }
+  .fab:hover{ transform: scale(1.08); }
+  .fab-wa{ background:#25D366; }
+  .fab-ig{ background: radial-gradient(circle at 30% 30%, #FEDA75, #FA7E1E 30%, #D62976 55%, #962FBF 75%, #4F5BD5); }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 860px){
+    .about-wrap, .contact-wrap{ grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 720px){
+    nav ul{
+      position: fixed;
+      top: 68px; left:0; right:0;
+      background: #fff;
+      flex-direction:column;
+      padding: 20px;
+      gap: 16px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+      transform: translateY(-150%);
+      transition: transform .3s ease;
+    }
+    nav ul.open{ transform: translateY(0); }
+    .menu-toggle{ display:flex; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <img src="logo.png" alt="Silu's Gift logo">
+      <span>
+        <span class="brand-name" style="display:block;">Silu's Gift</span>
+        <span class="brand-tag">little smile in every wrap</span>
+      </span>
+    </a>
+    <nav>
+      <ul id="navList">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://wa.me/910000000000?text=Hi%20Silu!%20I%20found%20your%20gifts%20online%20and%20I'd%20love%20a%20custom%20quote." target="_blank" class="nav-cta">Chat on WhatsApp</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <img src="logo.png" alt="Silu's Gift" class="hero-logo">
+    <div class="eyebrow">Custom & Personalized Gifting</div>
+    <h1>Every gift, wrapped<br>with a <span class="script">little smile</span></h1>
+    <p class="lead">Browse Silu's handpicked collection of personalized hampers, frames, resin art & more — then message her directly to make it truly yours.</p>
+    <div class="hero-actions">
+      <a href="#gallery" class="btn btn-primary">✨ Browse the Gallery</a>
+      <a href="https://wa.me/910000000000?text=Hi%20Silu!%20I'd%20love%20a%20custom%20gift%20quote." target="_blank" class="btn btn-whatsapp">💬 WhatsApp Silu</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">The Showcase</div>
+      <h2>Every piece is made to order</h2>
+      <p>Prices below are starting points — every gift is customized to your recipient, so final pricing depends on size, materials & personalization.</p>
+    </div>
+
+    <div class="chips" id="chipRow">
+      <div class="chip active" data-filter="all">All</div>
+      <div class="chip" data-filter="hampers">Hampers</div>
+      <div class="chip" data-filter="frames">Photo Frames</div>
+      <div class="chip" data-filter="resin">Resin Art</div>
+      <div class="chip" data-filter="boxes">Explosion Boxes</div>
+      <div class="chip" data-filter="mugs">Mugs & Bottles</div>
+      <div class="chip" data-filter="occasion">Occasion Specials</div>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+
+    <div class="placeholder-wrap">
+      <div class="placeholder-flag">📸 Placeholder content — swap these with real photos & captions from @silu_gifts</div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="how">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Simple Process</div>
+      <h2>How a custom gift comes together</h2>
+      <p>No cart, no checkout stress — just a quick chat and Silu handles the rest.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Browse & Shortlist</h3>
+        <p>Explore the gallery and pick a style, size or theme you love.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Message Your Idea</h3>
+        <p>Tap "Enquire" or WhatsApp Silu with the occasion, recipient & any special touches.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Get a Custom Quote</h3>
+        <p>Silu confirms design, materials & final price based on your customization.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h3>Confirm & Receive</h3>
+        <p>Approve the design, pay, and your gift is packed with a little smile.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Kind Words</div>
+      <h2>From happy customers</h2>
+    </div>
+    <div class="testimonials">
+      <div class="note-card">
+        <p class="quote">"The hamper Silu made for my mom's birthday was so thoughtful — every little detail felt personal!"</p>
+        <div class="note-author">— Placeholder review, add a real one</div>
+      </div>
+      <div class="note-card">
+        <p class="quote">"I sent 3 reference photos and she nailed the resin frame exactly how I imagined it 🥹"</p>
+        <div class="note-author">— Placeholder review, add a real one</div>
+      </div>
+      <div class="note-card">
+        <p class="quote">"Super quick replies on WhatsApp and the packaging alone made it feel like a premium gift."</p>
+        <div class="note-author">— Placeholder review, add a real one</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="about">
+  <div class="container about-wrap">
+    <div class="about-photo">
+      <img src="logo.png" alt="Silu's Gift">
+      <p class="script">"Little smile in every wrap"</p>
+    </div>
+    <div class="about-text">
+      <div class="eyebrow">About Silu's Gift</div>
+      <h2>Handmade with heart, made just for you</h2>
+      <p>Silu's Gift is a home-grown personalized gifting studio — every hamper, frame and keepsake is designed around the person receiving it, not a factory template. [Replace this paragraph with Silu's real story: how she started, what she loves about making custom gifts, and what makes her style unique.]</p>
+      <p>Follow along for daily inspiration, behind-the-scenes packing reels, and new design drops.</p>
+      <a href="https://www.instagram.com/silu_gifts/" target="_blank" class="ig-link">📷 @silu_gifts on Instagram →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Let's Create Something</div>
+      <h2>Tell Silu what you're imagining</h2>
+      <p>Fill the form or message directly — either way, you'll hear back with a custom quote.</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h3>Reach Silu directly</h3>
+        <a href="https://wa.me/910000000000" target="_blank" class="contact-row">
+          <span class="contact-icon">💬</span>
+          <span><strong>WhatsApp</strong><br>+91 00000 00000 (placeholder)</span>
+        </a>
+        <a href="https://www.instagram.com/silu_gifts/" target="_blank" class="contact-row">
+          <span class="contact-icon">📷</span>
+          <span><strong>Instagram DM</strong><br>@silu_gifts</span>
+        </a>
+        <div class="contact-row">
+          <span class="contact-icon">📍</span>
+          <span><strong>Based in</strong><br>[Add city/location]</span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-icon">⏱️</span>
+          <span><strong>Typical reply time</strong><br>Within a few hours</span>
+        </div>
+      </div>
+
+      <form id="enquiryForm">
+        <div class="field">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" required placeholder="e.g. Priya Sharma">
+        </div>
+        <div class="field">
+          <label for="phone">Phone / WhatsApp Number</label>
+          <input type="tel" id="phone" required placeholder="e.g. +91 98765 43210">
+        </div>
+        <div class="field">
+          <label for="occasion">Occasion</label>
+          <select id="occasion">
+            <option>Birthday</option>
+            <option>Anniversary</option>
+            <option>Wedding</option>
+            <option>Corporate / Bulk Order</option>
+            <option>Just Because</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="budget">Approximate Budget</label>
+          <select id="budget">
+            <option>Under ₹500</option>
+            <option>₹500 – ₹1000</option>
+            <option>₹1000 – ₹2500</option>
+            <option>₹2500+</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="details">What are you looking for?</label>
+          <textarea id="details" placeholder="Tell Silu about the gift, recipient, theme, or attach reference ideas when you message on WhatsApp."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="justify-content:center;">Send Enquiry</button>
+        <div class="form-msg" id="formMsg">✅ Thanks! This is a demo form — connect it to WhatsApp Business API, email, or Google Sheets so real enquiries reach Silu.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="logo.png" alt="Silu's Gift Logo" class="footer-logo" style="width: 58px; height: 58px; border-radius: 50%; margin: 0 auto 14px; border: 2.5px solid rgba(255,255,255,0.7); box-shadow: 0 6px 18px rgba(0,0,0,0.18); object-fit: cover;">
+  <div class="brand-name" style="font-size:1.4rem; color:#fff;">Silu's Gift</div>
+  <p class="footer-note" style="opacity:0.9; margin-top:6px;">little smile in every wrap</p>
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="https://www.instagram.com/silu_gifts/" target="_blank">Instagram</a>
+  </div>
+  <div class="footer-note">© 2026 Silu's Gift. Sample site — replace all placeholder text, images & contact details before publishing.</div>
+</footer>
+
+<div class="floating-actions">
+  <a href="https://www.instagram.com/silu_gifts/" target="_blank" class="fab fab-ig" title="Instagram">📷</a>
+  <a href="https://wa.me/910000000000?text=Hi%20Silu!%20I'd%20love%20a%20custom%20gift%20quote." target="_blank" class="fab fab-wa" title="WhatsApp">💬</a>
+</div>
+
+<script>
+  // Mobile menu toggle
+  const menuToggle = document.getElementById('menuToggle');
+  const navList = document.getElementById('navList');
+  menuToggle.addEventListener('click', () => navList.classList.toggle('open'));
+  navList.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navList.classList.remove('open')));
+
+  // Sample product data — REPLACE with Silu's real products & photos
+  const products = [
+    { name: "Personalized Photo Hamper", cat: "hampers", icon: "🎁", price: "₹799", desc: "Curated hamper with snacks, a photo frame & handwritten note." },
+    { name: "Custom Name Resin Frame", cat: "resin", icon: "🖼️", price: "₹549", desc: "Resin-cast frame with name, flowers & photo of your choice." },
+    { name: "Birthday Explosion Box", cat: "boxes", icon: "💥", price: "₹899", desc: "Pop-up box filled with photos, notes & tiny surprises." },
+    { name: "Couple Photo Mug Set", cat: "mugs", icon: "☕", price: "₹449", desc: "Set of 2 mugs printed with your favorite couple photo." },
+    { name: "Anniversary Love Hamper", cat: "hampers", icon: "💝", price: "₹1099", desc: "Chocolates, a scented candle & personalized card." },
+    { name: "Resin Keychain Duo", cat: "resin", icon: "🔑", price: "₹299", desc: "Matching resin keychains with initials or tiny charms." },
+    { name: "Scrapbook Memory Box", cat: "boxes", icon: "📖", price: "₹999", desc: "Handmade scrapbook + memory box combo for milestones." },
+    { name: "Corporate Gift Hamper", cat: "occasion", icon: "🏢", price: "₹1299", desc: "Bulk-order hampers branded for your team or clients." },
+    { name: "Custom Water Bottle", cat: "mugs", icon: "🍶", price: "₹399", desc: "Insulated bottle with name or quote printed on it." },
+  ];
+
+  const grid = document.getElementById('galleryGrid');
+
+  function renderProducts(filter){
+    grid.innerHTML = "";
+    const list = filter === "all" ? products : products.filter(p => p.cat === filter);
+    list.forEach(p => {
+      const card = document.createElement('div');
+      card.className = 'tag-card';
+      const waMsg = encodeURIComponent(`Hi Silu, I'm interested in the "${p.name}" — can you share more details & customization options?`);
+      card.innerHTML = `
+        <div class="tag-hole"></div>
+        <div class="tag-thumb">${p.icon}</div>
+        <div class="tag-body">
+          <span class="tag-cat">${p.cat}</span>
+          <h3>${p.name}</h3>
+          <p class="desc">${p.desc}</p>
+          <div class="tag-price">Starting from <span>${p.price}</span></div>
+          <div class="tag-note">Final price depends on customization</div>
+          <a href="https://wa.me/910000000000?text=${waMsg}" target="_blank" class="tag-enquire">💬 Enquire on WhatsApp</a>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+  }
+
+  renderProducts('all');
+
+  document.querySelectorAll('.chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      renderProducts(chip.dataset.filter);
+    });
+  });
+
+  // Demo form handling (no backend yet)
+  const form = document.getElementById('enquiryForm');
+  const formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    formMsg.style.display = 'block';
+    form.reset();
+    setTimeout(() => formMsg.style.display = 'none', 6000);
+  });
+</script>
+
+</body>
+</html>
